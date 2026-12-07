@@ -11,8 +11,8 @@ class CardApp(QWidget):
 
     def initUI(self):
 
-        self.resize(500, 200)
-        self.move(300, 200)
+        self.resize(700, 700)
+        self.move(500, 500)
 
         self.setWindowTitle('Business Card App')
 
@@ -42,6 +42,12 @@ class CardApp(QWidget):
 
         LE_address = QLineEdit("Enter your address")
         hlyt.addWidget(LE_address)
+
+        LB_email = QLabel("Email:")
+        hlyt.addWidget(LB_email)
+
+        LE_email = QLineEdit("Enter your email")
+        hlyt.addWidget(LE_email)
 
     def set_defaults(self):
         pass

@@ -13,7 +13,7 @@ class CardApp(QFrame):
     def initUI(self):
 
         self.resize(500, 200)
-        self.move(300, 200)
+        self.move(600, 600)
 
         self.setWindowTitle('Business Card App')
 
